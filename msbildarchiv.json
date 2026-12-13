@@ -1,0 +1,14 @@
+{
+  "client_id": "https://msanchez-de.github.io/oauth/msbildarchiv.json",
+  "client_name": "MS Medienarchiv",
+  "client_uri": "https://msanchez-de.github.io/oauth/",
+  "logo_uri": "https://msanchez-de.github.io/oauth/msbildarchiv.png",
+  "redirect_uris": [
+    "http://127.0.0.1:47814/higgsfield/callback",
+    "http://127.0.0.1:47815/higgsfield/callback",
+    "http://127.0.0.1:47816/higgsfield/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
