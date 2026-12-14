@@ -4,6 +4,6 @@
 
 | Datei | Programm | Dienst |
 | --- | --- | --- |
-| `msbildarchiv.json` | MS Medienarchiv (`de.msanchez.msbildarchiv`) | Higgsfield MCP |
+| `msbildarchiv.json` | Liniago, vormals MS Medienarchiv (`de.msanchez.msbildarchiv`) | Higgsfield MCP |
 
 Keine Schlüssel, keine persönlichen Daten.

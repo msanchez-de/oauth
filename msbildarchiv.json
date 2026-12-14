@@ -1,6 +1,6 @@
 {
   "client_id": "https://msanchez-de.github.io/oauth/msbildarchiv.json",
-  "client_name": "MS Medienarchiv",
+  "client_name": "Liniago",
   "client_uri": "https://msanchez-de.github.io/oauth/",
   "logo_uri": "https://msanchez-de.github.io/oauth/msbildarchiv.png",
   "redirect_uris": [
